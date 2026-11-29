@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>74,785</h3><sub>open remote jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>62,592</h3><sub>open remote jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-29 04:19 UTC</sub>
+<sub>Snapshot 2026-11-29 08:17 UTC</sub>
 
 </div>
 
@@ -50,18 +50,17 @@ Looking to work from home or from anywhere? This list is a fresh slice of remote
 
 ## Open jobs
 
-**74,785 open remote jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 04:19 UTC.** Apply links go to the employer's career page or hiring system.
+**62,592 open remote jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 08:17 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| Work From Home - New Member Welcome Specialist | Aogarciaagency | Aurora, Illinois |  | 2026-11-29 | [Apply](https://jobs.lever.co/aogarciaagency/55c7d3b5-a64c-49b6-97b5-73e72d370273) |
-| Work From Home - Benefits Coordination Specialist | Aogarciaagency | Sumter, South Carolina |  | 2026-11-29 | [Apply](https://jobs.lever.co/aogarciaagency/4d6acc4d-28c3-4d9e-8fea-f6b06338f9db) |
-| Remote - Benefits Coordination Specialist | Aogarciaagency | Missoula, Montana |  | 2026-11-29 | [Apply](https://jobs.lever.co/aogarciaagency/580bc886-b001-4378-b969-2f5defb6f0e7) |
+| Remote Optometrist | National Vision | Atlanta, GA, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/NationalVision1/744000164168309) |
 | Care Coordinator | SonderMind | Denver, CO |  | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/Sondermind/075201b1-cef7-4d7c-8ebc-587ba33bc83b) |
 | Manager, Customer Support | permitflow | New York City, NY | $100k-125k/yr | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/permitflow/08d45471-0427-4024-a3e9-b65142e77bcd) |
 | Senior Business Assistant (to the CFO) | Humanoid | US (Remote) |  | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/humanoid/be484959-b17e-48e7-a698-d4285af2732c) |
 | RevOps Engineer | aleph | Americas | $71k-195k/yr | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/aleph/d6551957-1628-4a09-8910-8c1fe571c8e2) |
+| Founding Harness Engineer - AI Agents (US only) | Bolder Apps | US |  | 2026-11-28 | [Apply](https://apply.workable.com/j/1BB6BB9D11) |
 | Director, Total Rewards | ethoslife | Remote US |  | 2026-11-28 | [Apply](https://job-boards.greenhouse.io/ethoslife/jobs/8956998002) |
 | Remote Customer Support Represemtative | Jobs for Humanity | Houston, Texas, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164134529) |
 | Remote Customer Support Representative | Jobs for Humanity | San Diego, CA, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164134659) |
@@ -77,6 +76,7 @@ Looking to work from home or from anywhere? This list is a fresh slice of remote
 | Operations Lead | clera | New York | $180k-220k/yr | 2026-11-28 | [Apply](https://jobs.ashbyhq.com/Clera/f6916779-75c3-4693-9e72-5f958c884c29) |
 | Operations Intern | clera | Salt Lake City |  | 2026-11-28 | [Apply](https://jobs.ashbyhq.com/Clera/59c41b02-0ad1-4077-aa33-71bb33b38b84) |
 | Vice President, Sales & Service / New Stadium Project | asmglobal | Remote, USA |  | 2026-11-28 | [Apply](https://asmglobal.wd1.myworkdayjobs.com/en-US/careers/job/Remote-USA/Vice-President--Sales---Service---New-Stadium-Project_R100126771) |
+| AI Executive Leadership Coach | Arootah | Remote |  | 2026-11-28 | [Apply](https://jobs.lever.co/arootah/05de27c0-134f-4744-a414-7f0c71897cb3) |
 | Founding Product Manager - US Remote | voize | New York | $170k-200k/yr | 2026-11-28 | [Apply](https://jobs.ashbyhq.com/voize/9aa32206-2cd9-4f2c-986a-dfe95220ec06) |
 | Strategy & Planning Manager (Remote) | cisco | 3 Locations |  | 2026-11-28 | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/RTP-North-Carolina-US/Strategy---Planning-Manager--Remote-_2029891) |
 | Temporary Senior Insights Analyst, Collaborative Journalism | nationalpublicradioinc | Remote |  | 2026-11-28 | [Apply](https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4754341005) |
@@ -93,6 +93,7 @@ Looking to work from home or from anywhere? This list is a fresh slice of remote
 | Chief Technology Leader – Americas | slrconsulting | Remote, USA |  | 2026-11-28 | [Apply](https://slrconsulting.wd103.myworkdayjobs.com/en-US/slrcareers/job/Remote-USA/Chief-Technology-Leader---Americas_JR102856) |
 | Managing Engineer - Product Security | allstate | US - Remote |  | 2026-11-28 | [Apply](https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/US---Remote/Managing-Engineer---Security_R29718) |
 | Associate Manager, Clinical Health Services (Remote, IL License) | CVS Health | IL - Work from home |  | 2026-11-28 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IL---Work-from-home/Associate-Manager--Clinical-Health-Services--Remote--IL-License-_R1068312-1) |
+| Human Resources Generalist | Vantage FCI, LLC | REMOTE |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4687681) |
 | Pathologist Assistant - FT - Day - Vassar | Vassar Brothers Medical Center | Poughkeepsie, NY, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/nuvance/job/op43AfwQ) |
 | E/PC Technician - FT - 36hr - Day/Eve | Danbury Hospital | New Milford, CT, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/nuvance/job/oKzWAfwz) |
 | Registered Nurse (RN), Pediatrics, Part Time Evening Night | Danbury Hospital | Danbury, CT, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/nuvance/job/oFORAfwE) |
@@ -103,9 +104,6 @@ Looking to work from home or from anywhere? This list is a fresh slice of remote
 | Global HR Business Partner - Enterprise | Pearson | United States |  | 2026-11-27 | [Apply](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26771) |
 | Lead Specialist, HR Mergers & Acquisitions | Pearson | New York, NY, United States |  | 2026-11-27 | [Apply](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26559) |
 | Administrative Assistant | Atomic Storage Group | Remote Worker - N/A |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695349) |
-| Work From Home Customer Service Representative | usasurveyjob | Birmingham, Alabama |  | 2026-11-27 | [Apply](https://jobs.lever.co/usasurveyjob/fbc65349-691b-4454-a5a8-43cd949f8080) |
-| Work From Home Customer Service Representative | usasurveyjob | Carrollton, Texas |  | 2026-11-27 | [Apply](https://jobs.lever.co/usasurveyjob/f59898cd-9587-434c-9558-d0e68d631ebc) |
-| Work From Home Customer Service Representative | usasurveyjob | Rancho Cucamonga, California |  | 2026-11-27 | [Apply](https://jobs.lever.co/usasurveyjob/a78f6f99-46b3-4641-b420-7e5d059cce00) |
 | Live Recieving- Days | Pilgrim's | Cold Spring, MN, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/jbs/job/o9t9Bfw6) |
 | Hatchery Embrex Crew Operator 3rd Shift | Pilgrim's | Russellville, AL, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/jbs/job/oTs9BfwP) |
 | BILLING REPRESENTATIVE | JBS Carriers, Inc. | Greeley, CO, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/jbs/job/oss9Bfwo) |
@@ -167,6 +165,7 @@ Looking to work from home or from anywhere? This list is a fresh slice of remote
 | Senior Solutions Architect — Enterprise | mirantis | Austin, TX, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/mirantis/744000164065256) |
 | Pre Sales Consultant EAM | IFS | Conshohocken, Pennsylvania, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/IFS1/744000164042283) |
 | Pre Sales Consultant | IFS | Conshohocken, Pennsylvania, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/IFS1/744000164047458) |
+| Demo Specialist I | gohighlevel | United States |  | 2026-11-27 | [Apply](https://jobs.lever.co/gohighlevel/4b0373bc-c6d1-4579-8856-9d70c0e63588) |
 | Business Development Manager - Nantes (CDD 6 mois) | deliveroo | Remote |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/deliveroo/jobs/8419500) |
 | NOC Engineer | Consensys | EMEA - Remote |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/consensys/jobs/8401718) |
 | Enterprise Account Executive | Box | Remote |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/boxinc/jobs/8420576) |
@@ -188,6 +187,7 @@ Looking to work from home or from anywhere? This list is a fresh slice of remote
 | Partner Manager (ESPs & Agencies) | wunderkind | Remote |  | 2026-11-26 | [Apply](https://www.wunderkind.co/careers/?gh_jid=8419584) |
 | Manager, Concierge Partnerships | wunderkind | Remote |  | 2026-11-26 | [Apply](https://www.wunderkind.co/careers/?gh_jid=8419602) |
 | Client Partner | wunderkind | Remote |  | 2026-11-26 | [Apply](https://www.wunderkind.co/careers/?gh_jid=8419559) |
+| Contract Analyst | kpler | New York | $75k-85k/yr | 2026-11-26 | [Apply](https://jobs.lever.co/kpler/01b41ab1-7860-43b2-a0be-bc2c974b1686) |
 | Healthcare Data Scientist (Remote, International) | John Snow Labs | Remote, REMOTE, US |  | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/JohnSnowLabs/744000163922429) |
 | Agency Integration Engineer | dwelly | Remote |  | 2026-11-26 | [Apply](https://job-boards.eu.greenhouse.io/dwelly/jobs/5049347101) |
 | Business Development Representative | bestpass | United States (Remote) |  | 2026-11-26 | [Apply](https://job-boards.greenhouse.io/bestpass/jobs/4731787006) |
