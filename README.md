@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>64,169</h3><sub>open remote jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>62,744</h3><sub>open remote jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-30 00:19 UTC</sub>
+<sub>Snapshot 2026-11-30 04:18 UTC</sub>
 
 </div>
 
@@ -50,11 +50,17 @@ Looking to work from home or from anywhere? This list is a fresh slice of remote
 
 ## Open jobs
 
-**64,169 open remote jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 00:19 UTC.** Apply links go to the employer's career page or hiring system.
+**62,744 open remote jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 04:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Marketing Analytics Undergraduate Summer Intern | centene | Remote-IL |  | 2026-11-30 | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-IL/Marketing-Analytics-Undergraduate-Summer-Intern_1667808) |
+| Senior Inventory Control Program Manager | NVIDIA | US, TX, Remote |  | 2026-11-30 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-TX-Remote/Senior-Inventory-Control-Program-Manager_JR2026670) |
+| Part-Time Implementation & PD Specialist (Texas) | pear-vc | Dallas |  | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/Pear-VC/817d8fb8-98f6-44da-be65-c9596c6ad3b7) |
+| Part-Time Implementation & PD Specialist (East Coast) | pear-vc | New York City |  | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/Pear-VC/772da73e-d053-44f0-b74e-1a6fe3ece1b6) |
+| Part-Time Implementation & PD Specialist (Mid America) | pear-vc | Chicago |  | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/Pear-VC/280350d7-2a63-4d01-b2ad-5bb9a19b74ad) |
+| Account Executive, Primary Care Partnerships | miramace | Boston or San Francisco, open to remote |  | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/miramace/dd03d3da-946e-4f7c-a0c0-d90bb32c6355) |
 | Principal Product Scientist, Safety | Alchemi | NYC / remote |  | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/Alchemi/4209fdfe-ae41-4995-96c9-0e4b03b53a93) |
 | AI Deployment Manager, Scale | SpaceX | Remote, United States |  | 2026-11-29 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946036002?gh_jid=8946036002) |
 | Sr Cyber Event Analyst (Shift: Thursday to Monday / 1:45 PM PDT to 10 PM PDT) | NBCUniversal | New York, NEW YORK, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000164187249) |
@@ -94,7 +100,6 @@ Looking to work from home or from anywhere? This list is a fresh slice of remote
 | Board Certified Behavior Analyst (BCBA) / Hybrid / Eglin, SC | tellos | Eglin | $100k-125k/yr | 2026-11-28 | [Apply](https://jobs.ashbyhq.com/tellos/8f9dd1fe-4991-43b4-b3fd-f6863dcf1d8e) |
 | Board Certified Behavior Analyst (BCBA) / Hybrid / Gaston, SC | tellos | United States/ South Carolina / Gaston | $100k-125k/yr | 2026-11-28 | [Apply](https://jobs.ashbyhq.com/tellos/0f8e3dae-ae49-44d8-b1ef-190438e8be6d) |
 | Vice President, Sales & Service / New Stadium Project | asmglobal | Remote, USA |  | 2026-11-28 | [Apply](https://asmglobal.wd1.myworkdayjobs.com/en-US/careers/job/Remote-USA/Vice-President--Sales---Service---New-Stadium-Project_R100126771) |
-| AI Executive Leadership Coach | Arootah | Remote |  | 2026-11-28 | [Apply](https://jobs.lever.co/arootah/05de27c0-134f-4744-a414-7f0c71897cb3) |
 | Founding Product Manager - US Remote | voize | New York | $170k-200k/yr | 2026-11-28 | [Apply](https://jobs.ashbyhq.com/voize/9aa32206-2cd9-4f2c-986a-dfe95220ec06) |
 | Strategy & Planning Manager (Remote) | cisco | 3 Locations |  | 2026-11-28 | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/RTP-North-Carolina-US/Strategy---Planning-Manager--Remote-_2029891) |
 | Temporary Senior Insights Analyst, Collaborative Journalism | nationalpublicradioinc | Remote |  | 2026-11-28 | [Apply](https://job-boards.greenhouse.io/nationalpublicradioinc/jobs/4754341005) |
@@ -113,7 +118,6 @@ Looking to work from home or from anywhere? This list is a fresh slice of remote
 | Associate Manager, Clinical Health Services (Remote, IL License) | CVS Health | IL - Work from home |  | 2026-11-28 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IL---Work-from-home/Associate-Manager--Clinical-Health-Services--Remote--IL-License-_R1068312-1) |
 | Shipping Supervisor | Auria Solutions | Fremont, OH, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/auriasolutions/job/ohL6yfwq) |
 | Customer Service Representative-Fitness (Remote - $15/hr) | American Specialty Health Incorporated | United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/ashcompanies/job/oWEXAfwR) |
-| Epic Optime Analyst - Remote | Montgomery County Government | VA, US |  | 2026-11-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9a1f1d-ff7a-41e9-9b4a-aecb5ca84ec4&ccId=19000101_000001&jobId=578706&lang=en_US&source=CC2) |
 | Human Resources Generalist | Vantage FCI, LLC | REMOTE |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4687681) |
 | Pathologist Assistant - FT - Day - Vassar | Vassar Brothers Medical Center | Poughkeepsie, NY, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/nuvance/job/op43AfwQ) |
 | E/PC Technician - FT - 36hr - Day/Eve | Danbury Hospital | New Milford, CT, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/nuvance/job/oKzWAfwz) |
@@ -125,9 +129,6 @@ Looking to work from home or from anywhere? This list is a fresh slice of remote
 | Global HR Business Partner - Enterprise | Pearson | United States |  | 2026-11-27 | [Apply](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26771) |
 | Lead Specialist, HR Mergers & Acquisitions | Pearson | New York, NY, United States |  | 2026-11-27 | [Apply](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26559) |
 | Administrative Assistant | Atomic Storage Group | Remote Worker - N/A |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695349) |
-| Work From Home Customer Service Representative | usasurveyjob | Birmingham, Alabama |  | 2026-11-27 | [Apply](https://jobs.lever.co/usasurveyjob/fbc65349-691b-4454-a5a8-43cd949f8080) |
-| Work From Home Customer Service Representative | usasurveyjob | Carrollton, Texas |  | 2026-11-27 | [Apply](https://jobs.lever.co/usasurveyjob/f59898cd-9587-434c-9558-d0e68d631ebc) |
-| Work From Home Customer Service Representative | usasurveyjob | Rancho Cucamonga, California |  | 2026-11-27 | [Apply](https://jobs.lever.co/usasurveyjob/a78f6f99-46b3-4641-b420-7e5d059cce00) |
 | Live Recieving- Days | Pilgrim's | Cold Spring, MN, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/jbs/job/o9t9Bfw6) |
 | Hatchery Embrex Crew Operator 3rd Shift | Pilgrim's | Russellville, AL, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/jbs/job/oTs9BfwP) |
 | BILLING REPRESENTATIVE | JBS Carriers, Inc. | Greeley, CO, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/jbs/job/oss9Bfwo) |
@@ -146,7 +147,6 @@ Looking to work from home or from anywhere? This list is a fresh slice of remote
 | Security Lead | check-technologies | New York City, NY | $240k-264k/yr | 2026-11-27 | [Apply](https://jobs.ashbyhq.com/check-technologies/d44c7cd4-0ce9-435a-b88c-0fb6ffea105e) |
 | Product Marketing Manager | canals | New York |  | 2026-11-27 | [Apply](https://jobs.ashbyhq.com/canals/f1b481fb-80e7-4627-b050-c4871fe382f0) |
 | Senior Product Designer | canals | New York |  | 2026-11-27 | [Apply](https://jobs.ashbyhq.com/canals/176dbba0-6a6e-423f-a5f8-2e3fca5be916) |
-| IT Project Manager | Huzzle | US |  | 2026-11-27 | [Apply](https://apply.workable.com/j/734FCABA2D) |
 | Senior IAM Engineer- IdentityIQ | athenahealth | Remote USA |  | 2026-11-27 | [Apply](https://athenahealth.wd1.myworkdayjobs.com/en-US/external/job/Remote-USA/Senior-IAM-Engineer--IdentityIQ_R15699) |
 | Data Center Technician III | astreya | Remote, CO |  | 2026-11-27 | [Apply](https://astreya.wd5.myworkdayjobs.com/en-US/life-at-astreya-opportunities/job/Remote-CO/Data-Center-Technician-III_R0018723) |
 | Data Center Technician II | astreya | Remote, VA |  | 2026-11-27 | [Apply](https://astreya.wd5.myworkdayjobs.com/en-US/life-at-astreya-opportunities/job/Remote-VA/Data-Center-Technician-II_R0018643) |
@@ -190,7 +190,7 @@ Looking to work from home or from anywhere? This list is a fresh slice of remote
 | Senior Solutions Architect — Enterprise | mirantis | Austin, TX, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/mirantis/744000164065256) |
 | Pre Sales Consultant EAM | IFS | Conshohocken, Pennsylvania, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/IFS1/744000164042283) |
 | Pre Sales Consultant | IFS | Conshohocken, Pennsylvania, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/IFS1/744000164047458) |
-| Business Development Manager - Nantes (CDD 6 mois) | deliveroo | Remote |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/deliveroo/jobs/8419500) |
+| Demo Specialist I | gohighlevel | United States |  | 2026-11-27 | [Apply](https://jobs.lever.co/gohighlevel/4b0373bc-c6d1-4579-8856-9d70c0e63588) |
 | NOC Engineer | Consensys | EMEA - Remote |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/consensys/jobs/8401718) |
 | Enterprise Account Executive | Box | Remote |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/boxinc/jobs/8420576) |
 | Account Executive | formance | New York | $250k-350k/yr | 2026-11-27 | [Apply](https://jobs.ashbyhq.com/formance/57940e0d-ac49-4045-bfcd-ad70f22fa9ee) |
@@ -202,9 +202,9 @@ Looking to work from home or from anywhere? This list is a fresh slice of remote
 | Strategic Account Manager | autostore | US Remote |  | 2026-11-27 | [Apply](https://autostore.wd3.myworkdayjobs.com/en-US/autostore/job/US-Remote/Strategic-Account-Manager_JR102848) |
 | Program Manager, Strategic Accounts | autostore | US Remote |  | 2026-11-27 | [Apply](https://autostore.wd3.myworkdayjobs.com/en-US/autostore/job/US-Remote/Program-Manager--Strategic-Accounts_JR102849) |
 | Splunk Admin (Remote) | cisco | Annapolis Junction, Maryland, US |  | 2026-11-27 | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Annapolis-Junction-Maryland-US/Splunk-Admin--Remote-_2027478) |
+| Lead Product Manager, Consumer Experience | LawnStarter | US |  | 2026-11-26 | [Apply](https://apply.workable.com/j/CE8F58A671) |
 | Product Owner / Security Researcher / NDA | gt-hq | Worldwide - Remote |  | 2026-11-26 | [Apply](https://jobs.ashbyhq.com/gt-hq/8da4fde0-4b90-4b99-8d61-341159cf3366) |
 | Enterprise Applications Engineer, Zendesk | GitLab | Remote, United States |  | 2026-11-26 | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8961167002) |
-| Senior Loyalty Marketing Lead | xero | US: San Mateo (1875 South Grant Street) |  | 2026-11-26 | [Apply](https://jobs.ashbyhq.com/xero/55da422b-7828-4262-9d29-7c37d492797b) |
 <!-- JOBS_TABLE_END -->
 
 <details>
