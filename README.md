@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>61,221</h3><sub>open remote jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>72,268</h3><sub>open remote jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-02 08:18 UTC</sub>
+<sub>Snapshot 2026-12-02 12:18 UTC</sub>
 
 </div>
 
@@ -50,18 +50,30 @@ Looking to work from home or from anywhere? This list is a fresh slice of remote
 
 ## Open jobs
 
-**61,221 open remote jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 08:18 UTC.** Apply links go to the employer's career page or hiring system.
+**72,268 open remote jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 12:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Technical Product Owner | CooperSurgical | United States |  | 2026-12-02 | [Apply](https://hcjy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11034) |
+| Specialist, Customer Success | Pearson | United States |  | 2026-12-02 | [Apply](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26759) |
+| Director – Business Services – Private Equity Advisory | crosscountry-consulting | United States |  | 2026-12-02 | [Apply](https://jobs.lever.co/crosscountry-consulting/604ff91f-a9be-4cd8-870d-e5f4660c38a9) |
+| Associate Director – Business Services – Private Equity Advisory | crosscountry-consulting | United States |  | 2026-12-02 | [Apply](https://jobs.lever.co/crosscountry-consulting/041b02cd-5e96-40e8-842d-bbfdce4f0821) |
+| Remote Psychiatric Mental Health Nurse Practitioner (PMHNP) - Colorado | prosperhealth | Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/prosperhealth/jobs/5314042007) |
+| Transaction Processing Officer | moniepoint | Remote |  | 2026-12-02 | [Apply](https://job-boards.eu.greenhouse.io/moniepoint/jobs/5056950101) |
+| Technical Support Specialist | Jobs for Humanity | Los Angeles, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164762386) |
+| Customer Service Representative | Jobs for Humanity | Los Angeles, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164763224) |
+| Project Coordinator | Jobs for Humanity | Los Angeles, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164771190) |
+| Account Executive - US - Remote | plumerai | US |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/plumerai/b9a099eb-2296-489f-a6e5-846bdb2cfe04) |
+| Director, People Operations | neko-health | New York | $243k-297k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/neko-health/a206b5a4-3c3d-400f-8e19-3a5f2469eebf) |
+| Head of Product Marketing (East Coast US) | n8n | New York, United States |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/n8n/4ff9131b-5a83-4590-8231-022a17d211f6) |
+| Campaign Manager, Sports & Entertainment (US EST) | kyra | US |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/kyra/033b07c9-b494-4576-ba8c-d9dfb8263b1b) |
+| Brand & Visual Designer | hud | San Francisco |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/hud/8e9bcc66-99ca-4ea1-8dc7-0dc80073a0ae) |
+| Social Support Contractor | eightsleep | Remote - US |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/eightsleep/f5c165fe-7354-4df4-9b6e-e7a5ebc31038) |
 | AI Tutor, Spanish - Temporary | SpaceX | Remote, United States |  | 2026-12-02 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946170002?gh_jid=8946170002) |
 | AI Tutor, Oromo - Temporary | SpaceX | Remote, United States |  | 2026-12-02 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946176002?gh_jid=8946176002) |
 | AI Tutor, Maltese - Temporary | SpaceX | Remote, United States |  | 2026-12-02 | [Apply](https://boards.greenhouse.io/spacex/jobs/8946178002?gh_jid=8946178002) |
 | Associate, Paid Social | realchemistry | Remote - USA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/realchemistry/jobs/5489634008) |
-| SEO Manager (Remote) | silverbackstrategies | Remote | $75k-90k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/silverbackstrategies/19531d45-8514-4a86-96da-74e3738e85fa) |
-| Senior SEO Manager (Remote) | silverbackstrategies | Remote | $90k-110k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/silverbackstrategies/178e38a8-51ad-4dd7-83b9-1ba881f38146) |
-| Senior Paid Media Manager (Remote) | silverbackstrategies | Remote | $90k-115k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/silverbackstrategies/31703438-af73-47eb-b19e-e4b466ae3c18) |
 | Strategic Solutions Engineer, West | Glean | Remote - US |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/gleanwork/jobs/4759908005) |
 | Grants Manager | givedirectly | United States (Remote) |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/givedirectly/jobs/4759489005) |
 | AI Product Marketing Lead | NielsenIQ | Illinois, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/NielsenIQ/744000164735929) |
@@ -107,19 +119,47 @@ Looking to work from home or from anywhere? This list is a fresh slice of remote
 | Physical Security Operations Lead | Cerebras | Sunnyvale, CA | $144.5k-182.75k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/cerebras/ecdcc8a6-5b2c-4733-bb14-08e8b704d7cc) |
 | Senior Customer Success Enablement Business Partner | camunda | United States |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/camunda/56525bef-ab3c-4d4c-9811-333dcb381c7a) |
 | Enterprise Business Development Representative | aquant | Newton, MA | $55k-60k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/Aquant/7c96e1ce-4f72-4d3d-8b75-d82e8676b8a9) |
-| Medical Licensing Specialist | LifeMD | New York, New York, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/99D082918A) |
-| Senior Infrastructure Engineer | Laravel | US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/DA2C7FE452) |
-| Senior Transportation Engineer | LaBella Associates | New Jersey, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/8F71FCA6D1) |
-| Business Development and Partnerships Director (Remote) | The Athletic | United States |  | 2026-12-01 | [Apply](https://jobs.lever.co/theathletic/7f7065ef-8cfe-413e-896d-6d156daf0899) |
+| Operations Manager - Audio Visual, Event Technology | Pinnacle Live | Miami Beach, FL, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/pinnaclelive/job/oTU9Bfwh) |
+| Hatchery Maintenance Hourly | Pilgrim's | Natchitoches, LA, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/pilgrims/job/ohfaBfw1) |
+| PROCUREMENT COORDINATOR 2ND SHIFT | JBS USA | Grand Island, NE, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/pilgrims/job/oP9aBfwt) |
+| EXPENSE CONTROL MANAGER | JBS USA | Council Bluffs, IA, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/pilgrims/job/oYmaBfwP) |
+| Recovery Coordinator III | Clarvida | Lancaster, CA, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/pathways/job/oRj9BfwE) |
+| Mental Health Clinician | Clarvida | Tacoma, WA, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/pathways/job/oWT9Bfwj) |
+| Case Management PSC I/II -Full-Service Partnership Intensive | Clarvida | Santa Ana, CA, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/pathways/job/okI8Afwu) |
+| Associate, Scoring Service | Pearson | Sacramento, CA, United States |  | 2026-12-01 | [Apply](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26837) |
+| Associate, Scoring Service | Pearson | Sacramento, CA, United States |  | 2026-12-01 | [Apply](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26834) |
+| Clinical Quality Senior Manager | EXL | United States |  | 2026-12-01 | [Apply](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23259) |
+| Director of Revenue Cycle, Claims & Insurance Follow-Up | Myriad Genetics | United States |  | 2026-12-01 | [Apply](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/6455) |
+| Director of Revenue Cycle, Patient Financial Services | Myriad Genetics | United States |  | 2026-12-01 | [Apply](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/6454) |
+| Assoc II Clinical Research | Myriad Genetics | United States |  | 2026-12-01 | [Apply](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/6451) |
+| Coalition Manager - Government Affairs | Fortive | Remote, United States |  | 2026-12-01 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10569) |
+| Regional Sales Manager - Eastern Region | NOV | NC, United States |  | 2026-12-01 | [Apply](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/45958) |
+| HPC Platform Engineer | Ford Motor Company | Dearborn, MI, United States |  | 2026-12-01 | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75134) |
+| Senior Machine Learning Analyst | Ford Motor Company | Dearborn, MI, United States |  | 2026-12-01 | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75118) |
+| Data Scientist | Ford Motor Company | Dearborn, MI, United States |  | 2026-12-01 | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75115) |
+| (Remote) Machine Learning Engineer | Oracle | United States |  | 2026-12-01 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352259) |
+| Regional Sales Director, Named Accounts | Fortinet | New York, NY, United States |  | 2026-12-01 | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25147) |
+| Major Account Manager | Fortinet | Sunnyvale, CA, United States |  | 2026-12-01 | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24226) |
+| Mitigation Project Manager | Michael Baker International | Lake Mary, FL, United States |  | 2026-12-01 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310253) |
+| Cash Applications Accounting Clerk | Michael Baker International | United States |  | 2026-12-01 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310247) |
+| Sr. Partner Manager, GPOs & Strategic / Partnerships | Ottimate | US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/490D524480) |
+| Sr. Partner Manager, Accounting / Partnerships | Ottimate | US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/DEE1A2BB7C) |
+| Growth Marketing Manager: Brand Authority and Demand Creation | Ottimate | US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/57EB74B6E3) |
+| Preventive Medicine and Population Health SME – Independent Consultant Talent P... | Altarum | United States |  | 2026-12-01 | [Apply](https://jobs.lever.co/altarum/4f5cb865-5856-4c8a-86a7-3c2eafd02471) |
+| Behavioral Health Clinical SME – Independent Consultant Talent Pipeline | Altarum | United States |  | 2026-12-01 | [Apply](https://jobs.lever.co/altarum/0a0c4ea1-03d7-4df6-9570-2427ecc4e472) |
+| Senior Structural Engineer - Existing Structures | walkerconsultants | New Haven, CT | $120k-150k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/walkerconsultants/4e2ab644-12b6-445c-b3eb-481c512c9226) |
+| Senior Clinical Operations Manager | vida | United States | $140k-155k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/vida/92b522f3-0b56-46e6-96d6-0e28e4797e63) |
+| Senior Technical Consultant - Front-end Development | Veeva Systems | Wisconsin - Madison |  | 2026-12-01 | [Apply](https://jobs.lever.co/veeva/b74fc15e-5253-406c-a9d0-9fb63ac90780) |
+| Senior Technical Consultant - Front-end Development | Veeva Systems | New Jersey - Princeton |  | 2026-12-01 | [Apply](https://jobs.lever.co/veeva/3bb62c90-0494-40fc-b5d6-38555d309eaa) |
+| Future Opportunities – Design, Engineering, Product Strategy & Delivery | txidigital | Remote (Virtual Location) |  | 2026-12-01 | [Apply](https://jobs.lever.co/txidigital/d49d9acb-b9b9-4b72-b352-e56a2660a3f3) |
+| Power Platform Developer/Copilot Subject Matter Expert (SME) | truetandem | Remote | $135k-155k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/truetandem/13d6065a-d029-4bbd-a7e9-e0cb70e1a08f) |
+| Senior Performance Analyst | Trend Health Partners | Remote | $80k-110k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/Trend-Health-Partners/e725a821-e270-4583-b436-b101520c7e69) |
+| Intern, MEGA | Wayve | Sunnyvale, California USA | $220k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/wayve/ccae83b5-3a5e-45d6-8c6c-22b55577d3cb) |
+| Director of Security | Wayve | Sunnyvale, California USA | $298k-370k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/wayve/54f088ee-89db-4f92-8bfe-bdf39bb14c2a) |
+| Hardware Architect | Wayve | Sunnyvale, California USA | $314.7k-384.75k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/wayve/048d2c93-cd89-4790-b810-ff2c3f7ba514) |
 | Account Executive, Commercial (Oregon/Washington) | purestorage | Remote, Oregon; Remote, Washington |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/purestorage/jobs/8396949) |
 | Account Executive, Commercial (Honolulu) | purestorage | Remote, Hawaii |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/purestorage/jobs/8396789) |
-| Security Engineer - Incident Management | Spotify | New York, NY |  | 2026-12-01 | [Apply](https://jobs.lever.co/spotify/b6214bce-71f6-4368-b4eb-055ff3742e86) |
 | Enterprise Sales Director - Southeast (CST or EST) | lively43 | United States - Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/lively43/jobs/6277105004) |
-| Strategic Account Executive - Los Angeles | saviynt | El Segundo, CA | $180k-199.999k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/saviynt/d6131886-0f50-41a4-a9c1-020f847372d4) |
-| Strategic Account Executive - Bay Area | saviynt | San Francisco | $180k-200k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/saviynt/a223c1a0-2f73-45aa-bd37-574796c5de3d) |
-| Enterprise Account Executive - Seattle | saviynt | Seattle | $170k-190k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/saviynt/4f0dd74e-a3e9-44bb-8643-215b723c3f59) |
-| Sr. Analyst, Sales Intelligence - Revenue Cycle (REMOTE) | enablecomp | Franklin, TN |  | 2026-12-01 | [Apply](https://jobs.lever.co/enablecomp/bf1ec60b-29c7-4945-827d-a05bf6d1bb7b) |
-| Provider Enrollment Specialist | enablecomp | Franklin, TN |  | 2026-12-01 | [Apply](https://jobs.lever.co/enablecomp/b9346545-9988-4c95-8187-1e58cc921e1d) |
 | Patient Access Liaison 1 - (PT, Night) | Danbury Hospital | Danbury, CT, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/o806Afwy) |
 | Unit Secretary/Coordinator - (PT, Days) | Danbury Hospital | Danbury, CT, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/o367AfwA) |
 | Supervisor Patient Access - Full Time | Danbury Hospital | New Milford, CT, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nuvance/job/oHX2Afw0) |
@@ -165,46 +205,6 @@ Looking to work from home or from anywhere? This list is a fresh slice of remote
 | Applied AI Engineer | talkdesk2 | Remote - United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/talkdesk2/jobs/8400416) |
 | Performance Marketing Manager | tactacam | Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/tactacam/jobs/4448140009) |
 | Retirement Plan Administrator, (HSR) | strongpointpartners | Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/strongpointpartners/jobs/5498394008) |
-| Benefits Analyst | Stitch Fix | Remote, USA |  | 2026-12-01 | [Apply](https://www.stitchfix.com/careers/jobs?gh_jid=8431249&gh_jid=8431249) |
-| Senior Controller (technical accounting) | sprchrgr | Open Role - Fully Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sprchrgr/jobs/4733209006) |
-| Senior/Staff GRC Manager | solutions | Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/solutions/jobs/4733187006) |
-| Sr. Software Engineer II, AI Experience (Remote Eligible) | Smartsheet | -REMOTE, USA- |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/smartsheet/jobs/8434679) |
-| Legal Director, Strategic Transactions | SentinelOne | United States - Remote |  | 2026-12-01 | [Apply](https://www.sentinelone.com/jobs/?gh_jid=8221900003) |
-| Quality Assurance Specialist | sanmar | Remote |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/sanmar/jobs/5313791007?gh_jid=5313791007) |
-| Sr. Sales Operations Analyst | Samsara | Remote - AZ; Remote - FL; Remote - GA; Remote - NC; Remote - NV; Remo... |  | 2026-12-01 | [Apply](https://www.samsara.com/company/careers/roles/8435201?gh_jid=8435201) |
-| Client Success Manager | rithum | United States - Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/rithum/jobs/8430827) |
-| Manager, Programmatic | realchemistry | Remote - USA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/realchemistry/jobs/5489517008) |
-| Associate Director, Programmatic | realchemistry | Remote - USA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/realchemistry/jobs/5489513008) |
-| Program Acquisition Executive, SLED | purestorage | Remote, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/purestorage/jobs/8430256) |
-| Chief Information Security Officer (Part-time) | pingcap | Remote - United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/pingcap/jobs/4523963009) |
-| Global Product Manager | pegasuslaboratoriesinc | Pensacola, FL (Remote) |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/pegasuslaboratoriesinc/jobs/5285550007) |
-| Director, SAR / CAR / CTR Filing Oversight — BSA/AML & Sanctions Operations | pathward | Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/pathward/jobs/6276026004) |
-| AI Internship - Summer 2027 | opensesame | Remote |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8435502?gh_jid=8435502) |
-| AI Automation Engineer | opensesame | Remote |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8435659?gh_jid=8435659) |
-| Partner Development Manager | ooma | Remote, US |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/ooma/jobs/5313636007) |
-| Director of Brand Management | Omada Health | Remote, USA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/omadahealth/jobs/8414566) |
-| Lab Genetic Counselor | natera | US Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/natera/jobs/6268215004) |
-| Lead, Security Architecture and Engineering (Remote) | myriad360 | Remote - United States |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/myriad360/jobs/8933925002?gh_jid=8933925002) |
-| AVP/VP Data Center Service Provider (Remote) | myriad360 | Remote - United States |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/myriad360/jobs/8967553002?gh_jid=8967553002) |
-| Contracts Manager | muonspace | Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5313711007) |
-| National Client Service Specialist | merceradvisors | Remote, USA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/merceradvisors/jobs/5485586008) |
-| Senior Data Engineer | Mercury | San Francisco, CA, New York, NY, Portland, OR, or Remote within Canad... |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/mercury/jobs/6275936004) |
-| Senior Engineering Manager | localitymediallcdbafirstdue | Remote - US Only |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/localitymediallcdbafirstdue/jobs/4519945009) |
-| Senior Applied AI Specialist | LaunchDarkly | Remote - US |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/launchdarkly/jobs/8221760003) |
-| EMEA Partner & Alliances Lead | LaunchDarkly | Remote - EMEA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/launchdarkly/jobs/8221527003) |
-| Founding Research Lead, Synthetic | knit | New York, New York, United States, United States (Remote) |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/knit/jobs/4528756009) |
-| Executive Director, Clinical Science | iovancebiotherapeutics | Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/iovancebiotherapeutics/jobs/5497909008) |
-| Director of Revenue Operations | interpayments | Remote |  | 2026-12-01 | [Apply](https://interpayments.com/who-we-are/careers/?gh_jid=5312515007) |
-| Senior Salesforce Developer | Instacart | United States - Remote |  | 2026-12-01 | [Apply](https://instacart.careers/job/?gh_jid=8415368) |
-| Service Excellence Lead | industrialelectricmanufacturing | US - Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4529312009) |
-| Workforce Solutions Engineer | incode | Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/incode/jobs/6273823004) |
-| Data Solutions - Automation | icapitalnetwork | Remote - United States; Salt Lake City, Utah, United States; Stamford... |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8944952002) |
-| Sr. Custom Applications Developer (Azure and AI) | hermansoncompany | Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/hermansoncompany/jobs/5498510008) |
-| Business Applications Developer (Power Platform) | hermansoncompany | Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/hermansoncompany/jobs/5498480008) |
-| Credentialing Specialist | hellobackpack | Corporate - Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/hellobackpack/jobs/4759779005) |
-| Staff Product Marketing Manager - AppSec | harnessinc | U.S. (Remote) |  | 2026-12-01 | [Apply](https://www.harness.io/company/jobs/apply?gh_jid=5313594007&gh_jid=5313594007) |
-| Copywriter Intern - Spring 2027 | goldenhippo | Remote |  | 2026-12-01 | [Apply](https://www.golden-careers.com/jobs/4759796005?gh_jid=4759796005) |
-| 1211 - Social Media Content & Community Manager | gofasti | Remote |  | 2026-12-01 | [Apply](https://careers.gofasti.com/job-application/6276420004?gh_jid=6276420004) |
 <!-- JOBS_TABLE_END -->
 
 <details>
